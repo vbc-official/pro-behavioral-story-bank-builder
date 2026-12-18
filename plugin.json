@@ -1,0 +1,17 @@
+{
+  "name": "pro-behavioral-story-bank-builder",
+  "displayName": "Building a Reusable STAR Behavioral Interview Story Bank (Xây dựng kho câu chuyện phỏng vấn hành vi theo khung STAR tái sử dụng)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-behavioral-story-bank-builder",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Building a Reusable STAR Behavioral Interview Story Bank | Xây dựng kho câu chuyện phỏng vấn hành vi theo khung STAR tái sử dụng - Kiến tạo ngân hàng câu chuyện phỏng vấn hành vi đa",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-behavioral-story-bank-builder (Xây dựng kho câu chuyện phỏng vấn hành vi theo khung STAR tái sử dụng) to my current task",
+    "Validate inputs and checklist for pro-behavioral-story-bank-builder"
+  ]
+}
